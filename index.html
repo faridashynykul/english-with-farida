@@ -1,0 +1,1627 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English with Farida | Modern English Teacher</title>
+  <meta
+    name="description"
+    content="English with Farida is a modern personal brand website for an English teacher with lessons, materials, games, photos, videos, and contact options."
+  />
+  <meta
+    name="keywords"
+    content="преподаватель английского, уроки английского, материалы, грамматика, разговорный английский, английский с Фаридой"
+  />
+  <meta name="theme-color" content="#f7c7d9" />
+  <meta property="og:title" content="English with Farida" />
+  <meta
+    property="og:description"
+    content="Learn English in a simple, stylish, and enjoyable way with Farida."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Outfit:wght@400;500;600;700;800&amp;display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #fffaf7;
+      --bg-soft: rgba(255, 255, 255, 0.7);
+      --surface: rgba(255, 255, 255, 0.82);
+      --surface-strong: rgba(255, 255, 255, 0.94);
+      --text: #1d2140;
+      --muted: #5f6782;
+      --line: rgba(91, 103, 145, 0.18);
+      --accent: #ff7fa5;
+      --accent-strong: #ef5e8b;
+      --accent-2: #75c9f1;
+      --accent-3: #ffd270;
+      --accent-4: #91d5b2;
+      --shadow: 0 24px 80px rgba(54, 41, 93, 0.13);
+      --radius-xl: 30px;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --max-width: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Manrope", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(255, 186, 209, 0.52), transparent 28%),
+        radial-gradient(circle at top right, rgba(117, 201, 241, 0.33), transparent 24%),
+        radial-gradient(circle at 15% 85%, rgba(255, 210, 112, 0.28), transparent 20%),
+        linear-gradient(180deg, #fff9f6 0%, #fffdf9 46%, #ffffff 100%);
+      min-height: 100vh;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body.menu-open {
+      overflow: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    button,
+    input,
+    textarea {
+      font: inherit;
+    }
+
+    .page-shell {
+      position: relative;
+      isolation: isolate;
+    }
+
+    .page-shell::before,
+    .page-shell::after {
+      content: "";
+      position: fixed;
+      inset: auto auto 8% -8%;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: rgba(145, 213, 178, 0.14);
+      filter: blur(18px);
+      z-index: -2;
+      pointer-events: none;
+    }
+
+    .page-shell::after {
+      inset: 11% -8% auto auto;
+      background: rgba(117, 201, 241, 0.14);
+    }
+
+    .container {
+      width: min(var(--max-width), calc(100% - 2rem));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      backdrop-filter: blur(18px);
+      background: rgba(255, 250, 247, 0.8);
+      border-bottom: 1px solid rgba(91, 103, 145, 0.08);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 78px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+      font-family: "Outfit", sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(255, 127, 165, 0.98), rgba(117, 201, 241, 0.95));
+      color: white;
+      box-shadow: 0 18px 40px rgba(239, 94, 139, 0.3);
+      font-size: 1.05rem;
+    }
+
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-family: "Manrope", sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      padding: 0.75rem 1rem;
+      border-radius: 999px;
+      color: var(--muted);
+      font-weight: 600;
+      transition: 180ms ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--text);
+      transform: translateY(-1px);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.82rem 1.15rem;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+      color: white;
+      font-weight: 700;
+      box-shadow: 0 14px 30px rgba(239, 94, 139, 0.24);
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .nav-cta:hover,
+    .nav-cta:focus-visible,
+    .primary-btn:hover,
+    .primary-btn:focus-visible,
+    .secondary-btn:hover,
+    .secondary-btn:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 34px rgba(55, 44, 92, 0.14);
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.86);
+      box-shadow: 0 10px 24px rgba(55, 44, 92, 0.08);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .hero {
+      padding: 5.5rem 0 2rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.8fr);
+      gap: 1.6rem;
+      align-items: stretch;
+    }
+
+    .hero-card,
+    .glass-card {
+      background: var(--surface);
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(16px);
+      border-radius: var(--radius-xl);
+    }
+
+    .hero-card {
+      padding: clamp(1.6rem, 4vw, 3rem);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      inset: auto -40px -50px auto;
+      width: 180px;
+      height: 180px;
+      background: radial-gradient(circle, rgba(117, 201, 241, 0.26), transparent 68%);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.45rem 0.78rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.88);
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 10px 22px rgba(55, 44, 92, 0.06);
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Outfit", sans-serif;
+      letter-spacing: -0.04em;
+      line-height: 1.05;
+      margin: 0;
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 7vw, 5.2rem);
+      margin-top: 1rem;
+      max-width: 10ch;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      margin-bottom: 1rem;
+    }
+
+    h3 {
+      font-size: 1.35rem;
+      margin-bottom: 0.7rem;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.05rem, 2vw, 1.28rem);
+      color: var(--accent-strong);
+      font-weight: 800;
+      margin: 1rem 0 0.75rem;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.06rem;
+      max-width: 62ch;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 1.7rem;
+    }
+
+    .primary-btn,
+    .secondary-btn,
+    .pill-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 0.95rem 1.28rem;
+      border-radius: 999px;
+      font-weight: 800;
+      transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+    }
+
+    .primary-btn {
+      background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+      color: white;
+      box-shadow: 0 16px 28px rgba(239, 94, 139, 0.26);
+    }
+
+    .secondary-btn {
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--text);
+    }
+
+    .hero-side {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .profile-panel {
+      padding: 1.4rem;
+      display: grid;
+      gap: 1.1rem;
+    }
+
+    .avatar-panel {
+      border-radius: 24px;
+      padding: 1.35rem;
+      min-height: 260px;
+      background:
+        linear-gradient(155deg, rgba(255, 255, 255, 0.88), rgba(255, 245, 248, 0.86)),
+        linear-gradient(135deg, rgba(255, 127, 165, 0.2), rgba(117, 201, 241, 0.22));
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .avatar-panel::before,
+    .avatar-panel::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .avatar-panel::before {
+      width: 210px;
+      height: 210px;
+      background: rgba(255, 127, 165, 0.12);
+      top: -40px;
+      right: -40px;
+    }
+
+    .avatar-panel::after {
+      width: 150px;
+      height: 150px;
+      background: rgba(117, 201, 241, 0.16);
+      bottom: -28px;
+      left: -28px;
+    }
+
+    .portrait {
+      width: 120px;
+      height: 120px;
+      display: grid;
+      place-items: center;
+      border-radius: 28px;
+      font-family: "Outfit", sans-serif;
+      font-size: 2.6rem;
+      font-weight: 800;
+      color: white;
+      background: linear-gradient(135deg, var(--accent-strong), var(--accent-2));
+      box-shadow: 0 20px 40px rgba(82, 52, 120, 0.22);
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-photo {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 24px;
+      display: block;
+      position: relative;
+      z-index: 1;
+      border: 4px solid rgba(255, 255, 255, 0.92);
+      box-shadow: 0 22px 44px rgba(82, 52, 120, 0.18);
+      margin-bottom: 1rem;
+    }
+
+    .floating-notes {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .note {
+      padding: 0.9rem 1rem;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.86);
+      color: var(--muted);
+      font-size: 0.92rem;
+      box-shadow: 0 12px 22px rgba(55, 44, 92, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+
+    .stat-card {
+      padding: 1rem;
+      border-radius: 20px;
+      background: var(--surface-strong);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+    }
+
+    .stat-card strong {
+      display: block;
+      font-family: "Outfit", sans-serif;
+      font-size: 1.6rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .stat-card span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .section {
+      padding: 2.2rem 0;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .section-header p {
+      margin: 0;
+      max-width: 60ch;
+      color: var(--muted);
+    }
+
+    .about-grid,
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.2rem;
+    }
+
+    .card {
+      padding: 1.5rem;
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      box-shadow: 0 18px 54px rgba(51, 42, 88, 0.08);
+      backdrop-filter: blur(16px);
+    }
+
+    .skill-list,
+    .resource-list,
+    .check-list {
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .skill-item,
+    .resource-item,
+    .check-item {
+      display: flex;
+      gap: 0.9rem;
+      align-items: flex-start;
+      padding: 1rem 1.05rem;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.84);
+      border: 1px solid rgba(255, 255, 255, 0.72);
+    }
+
+    .skill-item strong,
+    .resource-item strong,
+    .check-item strong {
+      display: block;
+      font-size: 1rem;
+    }
+
+    .skill-item p,
+    .resource-item p,
+    .check-item p,
+    .lesson-card p,
+    .material-card p,
+    .media-card p,
+    .game-card p,
+    .contact-card p {
+      margin: 0.25rem 0 0;
+      color: var(--muted);
+    }
+
+    .icon-dot {
+      flex: 0 0 auto;
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(255, 127, 165, 0.16), rgba(117, 201, 241, 0.16));
+      color: var(--accent-strong);
+      font-weight: 800;
+    }
+
+    .lessons-grid,
+    .materials-grid,
+    .media-grid,
+    .games-grid,
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .lesson-card,
+    .material-card,
+    .media-card,
+    .game-card,
+    .contact-card {
+      padding: 1.35rem;
+      border-radius: 22px;
+      background: var(--surface);
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      box-shadow: 0 18px 54px rgba(51, 42, 88, 0.08);
+      backdrop-filter: blur(16px);
+      transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+      height: 100%;
+    }
+
+    .lesson-card:hover,
+    .material-card:hover,
+    .media-card:hover,
+    .game-card:hover,
+    .contact-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 22px 64px rgba(48, 37, 81, 0.13);
+      border-color: rgba(255, 127, 165, 0.24);
+    }
+
+    .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.4rem 0.72rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.95rem;
+    }
+
+    .label.pink {
+      background: rgba(255, 127, 165, 0.14);
+      color: var(--accent-strong);
+    }
+
+    .label.blue {
+      background: rgba(117, 201, 241, 0.16);
+      color: #257db8;
+    }
+
+    .label.gold {
+      background: rgba(255, 210, 112, 0.2);
+      color: #a17212;
+    }
+
+    .label.green {
+      background: rgba(145, 213, 178, 0.2);
+      color: #2f7a56;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.1rem;
+    }
+
+    .pill-link {
+      font-size: 0.95rem;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--line);
+    }
+
+    .pill-link:hover,
+    .pill-link:focus-visible {
+      background: white;
+      transform: translateY(-2px);
+    }
+
+    .note-box {
+      margin-top: 1rem;
+      padding: 1rem 1.05rem;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px dashed rgba(255, 127, 165, 0.35);
+      color: var(--muted);
+    }
+
+    .media-preview,
+    .video-placeholder {
+      min-height: 190px;
+      display: flex;
+      align-items: flex-end;
+      margin-bottom: 1rem;
+      padding: 1rem;
+      border-radius: 22px;
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(150deg, rgba(255, 255, 255, 0.9), rgba(255, 246, 249, 0.78)),
+        linear-gradient(135deg, rgba(255, 127, 165, 0.16), rgba(117, 201, 241, 0.16));
+      border: 1px solid rgba(255, 255, 255, 0.82);
+    }
+
+    .video-placeholder {
+      min-height: 220px;
+      align-items: center;
+      text-align: left;
+    }
+
+    .media-preview::before,
+    .video-placeholder::before {
+      content: "";
+      position: absolute;
+      inset: auto -30px -40px auto;
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: rgba(117, 201, 241, 0.18);
+    }
+
+    .media-preview::after,
+    .video-placeholder::after {
+      content: "";
+      position: absolute;
+      inset: -24px auto auto -24px;
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background: rgba(255, 127, 165, 0.14);
+    }
+
+    .media-preview-content,
+    .video-placeholder-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .media-preview strong,
+    .video-placeholder strong {
+      display: block;
+      font-family: "Outfit", sans-serif;
+      font-size: 1.22rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .interactive-wrap {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .quiz-option,
+    .scramble-btn {
+      width: 100%;
+      border: 0;
+      cursor: pointer;
+      text-align: left;
+      margin-top: 0.7rem;
+      padding: 0.9rem 1rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--text);
+      box-shadow: inset 0 0 0 1px rgba(91, 103, 145, 0.14);
+      transition: 180ms ease;
+    }
+
+    .quiz-option:hover,
+    .quiz-option:focus-visible,
+    .scramble-btn:hover,
+    .scramble-btn:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: inset 0 0 0 1px rgba(255, 127, 165, 0.35), 0 14px 26px rgba(48, 37, 81, 0.08);
+    }
+
+    .quiz-option.correct {
+      background: rgba(145, 213, 178, 0.18);
+      box-shadow: inset 0 0 0 1px rgba(72, 165, 111, 0.36);
+    }
+
+    .quiz-option.wrong {
+      background: rgba(255, 127, 165, 0.14);
+      box-shadow: inset 0 0 0 1px rgba(239, 94, 139, 0.34);
+    }
+
+    .quiz-feedback,
+    .scramble-feedback {
+      min-height: 1.5rem;
+      margin-top: 0.8rem;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .scramble-word {
+      font-family: "Outfit", sans-serif;
+      font-size: 2rem;
+      letter-spacing: 0.1em;
+      margin: 0.3rem 0 0.8rem;
+    }
+
+    .form-card {
+      padding: 1.5rem;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(255, 252, 253, 0.84));
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      box-shadow: 0 18px 54px rgba(51, 42, 88, 0.08);
+    }
+
+    .field-grid {
+      display: grid;
+      gap: 0.9rem;
+      margin-top: 1rem;
+    }
+
+    label {
+      display: grid;
+      gap: 0.45rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 0.98rem 1rem;
+      border: 1px solid rgba(91, 103, 145, 0.15);
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--text);
+      outline: none;
+      transition: border-color 180ms ease, box-shadow 180ms ease;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: rgba(239, 94, 139, 0.4);
+      box-shadow: 0 0 0 4px rgba(255, 127, 165, 0.12);
+    }
+
+    textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    .helper-text,
+    .footer-copy {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .footer {
+      padding: 1.2rem 0 2.6rem;
+    }
+
+    .footer-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.15rem 1.25rem;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      box-shadow: 0 18px 54px rgba(51, 42, 88, 0.08);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 700ms ease, transform 700ms ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid,
+      .interactive-wrap,
+      .lessons-grid,
+      .materials-grid,
+      .media-grid,
+      .games-grid,
+      .social-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stat-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .section-header {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links,
+      .nav-cta {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-grid;
+        place-items: center;
+      }
+
+      .mobile-menu {
+        position: fixed;
+        inset: 78px 1rem auto 1rem;
+        display: grid;
+        gap: 0.4rem;
+        padding: 1rem;
+        border-radius: 24px;
+        background: rgba(255, 255, 255, 0.96);
+        box-shadow: 0 22px 50px rgba(39, 33, 64, 0.16);
+        border: 1px solid rgba(255, 255, 255, 0.82);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-12px);
+        transition: 180ms ease;
+      }
+
+      .mobile-menu.open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      .mobile-menu a {
+        padding: 0.9rem 1rem;
+        border-radius: 16px;
+        font-weight: 700;
+      }
+
+      .mobile-menu a:hover,
+      .mobile-menu a:focus-visible {
+        background: rgba(255, 127, 165, 0.08);
+      }
+    }
+
+    @media (min-width: 981px) {
+      .mobile-menu {
+        display: none;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .hero {
+        padding-top: 4.6rem;
+      }
+
+      .container {
+        width: min(var(--max-width), calc(100% - 1.1rem));
+      }
+
+      .hero-card,
+      .card,
+      .lesson-card,
+      .material-card,
+      .game-card,
+      .contact-card,
+      .form-card {
+        padding: 1.2rem;
+      }
+
+      .floating-notes,
+      .stat-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .button-row {
+        flex-direction: column;
+      }
+
+      .primary-btn,
+      .secondary-btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home" aria-label="English with Farida home page">
+          <span class="brand-badge">F</span>
+          <span>
+            English with Farida
+            <small>Modern English Teacher</small>
+          </span>
+        </a>
+
+        <nav aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#lessons">Lessons</a></li>
+            <li><a href="#worksheets">Worksheets</a></li>
+            <li><a href="#media">Photo &amp; Video</a></li>
+            <li><a href="#games">Games</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a class="nav-cta" href="#contact">Book a Lesson</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          ☰
+        </button>
+      </div>
+
+      <nav class="container mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#lessons">Lessons</a>
+        <a href="#worksheets">Worksheets</a>
+        <a href="#media">Photo &amp; Video</a>
+        <a href="#games">Games</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-card reveal">
+            <span class="eyebrow">Personal English Brand</span>
+
+            <!-- РЕДАКТИРОВАТЬ: здесь можно менять главный заголовок и подзаголовок -->
+            <h1>English with Farida</h1>
+            <p class="hero-subtitle">Learn English in a simple and fun way</p>
+
+            <!-- РЕДАКТИРОВАТЬ: замени это вступление на свой текст -->
+            <p class="lead">
+              Привет! Я Фарида, современный преподаватель английского языка. Я создаю
+              понятные, эстетичные и интересные уроки для детей и подростков, помогаю
+              разобраться с грамматикой, развивать разговорную речь и полюбить английский
+              без стресса.
+            </p>
+
+            <div class="button-row">
+              <a class="primary-btn" href="#lessons">My Lessons</a>
+              <a class="secondary-btn" href="#worksheets">Worksheets</a>
+              <a class="secondary-btn" href="#contact">Contact Me</a>
+            </div>
+          </div>
+
+          <div class="hero-side reveal">
+            <div class="profile-panel glass-card">
+              <div class="avatar-panel">
+                <!-- РЕДАКТИРОВАТЬ: чтобы заменить фото в заголовке, поменяй файл farida-hero.jpg -->
+                <img class="hero-photo" src="farida-hero.jpg" alt="Farida English teacher collage" />
+                <div class="floating-notes">
+                  <div class="note">Разговорная практика без зажатости</div>
+                  <div class="note">Креативные уроки для детей и подростков</div>
+                  <div class="note">Понятные объяснения грамматики</div>
+                  <div class="note">Удобные уроки и материалы в Canva</div>
+                </div>
+              </div>
+
+              <div class="stat-grid">
+                <!-- РЕДАКТИРОВАТЬ: эти мини-блоки можно менять в любое время -->
+                <div class="stat-card">
+                  <strong>1:1</strong>
+                  <span>Индивидуальные уроки</span>
+                </div>
+                <div class="stat-card">
+                  <strong>Дети</strong>
+                  <span>Мягкий и дружелюбный подход</span>
+                </div>
+                <div class="stat-card">
+                  <strong>Подростки</strong>
+                  <span>Современные темы и практика</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">About Me</span>
+              <h2>Creative teaching with a modern, personal touch</h2>
+            </div>
+            <p>
+              Этот блок легко редактировать позже. Здесь можно менять описание,
+              опыт, стиль преподавания и то, с какими учениками ты хочешь работать.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <article class="card reveal">
+              <h3>My Teaching Style</h3>
+              <!-- РЕДАКТИРОВАТЬ: замени этот текст на свою историю, опыт или подход -->
+              <p class="lead">
+                Я молодой преподаватель английского с креативным и современным стилем
+                обучения. Мне важно, чтобы уроки были понятными, красивыми и интересными,
+                а ученики чувствовали себя уверенно и спокойно. Моя цель — сделать английский
+                не страшным, а любимым предметом.
+              </p>
+              <div class="note-box">
+                Подсказка: это обычный абзац, поэтому ты легко можешь заменить его на
+                свой текст, достижения, сертификаты или философию преподавания.
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <h3>What I Help Students With</h3>
+              <div class="skill-list">
+                <div class="skill-item">
+                  <div class="icon-dot">01</div>
+                  <div>
+                    <strong>Уроки для детей и подростков</strong>
+                    <p>Дружелюбные занятия с визуалами, играми и заданиями по возрасту.</p>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="icon-dot">02</div>
+                  <div>
+                    <strong>Грамматика без стресса</strong>
+                    <p>Понятные объяснения, примеры и практика без перегруза.</p>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="icon-dot">03</div>
+                  <div>
+                    <strong>Разговорная практика</strong>
+                    <p>Полезные темы, упражнения на уверенность и живое общение на уроке.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="lessons">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">My Lessons</span>
+              <h2>Lessons that are easy to open, update, and expand</h2>
+            </div>
+            <p>
+              Чтобы добавить новый урок, просто скопируй карточку ниже и замени название,
+              описание, ссылку и при желании фото или видео по теме. Структура сделана
+              простой, чтобы ты могла менять всё сама в любое время.
+            </p>
+          </div>
+
+          <div class="lessons-grid">
+            <!-- ДОБАВИТЬ УРОК: скопируй любой блок article.lesson-card и измени содержимое -->
+            <article class="lesson-card reveal">
+              <span class="label pink">Grade 11</span>
+              <h3>Earthquake Lesson</h3>
+              <p>
+                Готовый Canva-урок для старших классов. Подходит для темы природных
+                явлений, чтения, новой лексики и обсуждения.
+              </p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКУ НА СВОЙ УРОК В CANVA -->
+                <a class="pill-link" href="https://englishwithfarida.my.canva.site/11quake" target="_blank" rel="noreferrer">Открыть урок</a>
+              </div>
+            </article>
+
+            <article class="lesson-card reveal">
+              <span class="label blue">Science</span>
+              <h3>Types of Energy</h3>
+              <p>
+                Тема энергии, лексика по science и визуальная практика для объяснения
+                новой темы понятно и современно.
+              </p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКУ НА СВОЙ УРОК В CANVA -->
+                <a class="pill-link" href="https://englishwithfarida.my.canva.site/types%20of%20energy" target="_blank" rel="noreferrer">Открыть урок</a>
+              </div>
+            </article>
+
+            <article class="lesson-card reveal">
+              <span class="label gold">Grade 3</span>
+              <h3>3 Grade Lessons</h3>
+              <p>
+                Подборка готовых уроков для 3 класса с простыми заданиями, яркими
+                визуалами и удобной структурой для детей.
+              </p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКУ НА СВОЙ УРОК В CANVA -->
+                <a class="pill-link" href="https://englishwithfarida.my.canva.site/3gradelessons" target="_blank" rel="noreferrer">Открыть урок</a>
+              </div>
+            </article>
+
+            <article class="lesson-card reveal">
+              <span class="label green">A Grade</span>
+              <h3>A Grade Lesson</h3>
+              <p>
+                Готовый урок в Canva, который можно открывать прямо с сайта и использовать
+                как отдельное занятие или часть программы.
+              </p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКУ НА СВОЙ УРОК В CANVA -->
+                <a class="pill-link" href="https://englishwithfarida.my.canva.site/a-grade" target="_blank" rel="noreferrer">Открыть урок</a>
+              </div>
+            </article>
+
+            <article class="lesson-card reveal">
+              <span class="label pink">Grade 5</span>
+              <h3>5 Grade Lesson</h3>
+              <p>
+                Урок для 5 класса с понятной подачей, заданиями по теме и визуальной
+                структурой, удобной для школьников.
+              </p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКУ НА СВОЙ УРОК В CANVA -->
+                <a class="pill-link" href="https://englishwithfarida.my.canva.site/5-grade" target="_blank" rel="noreferrer">Открыть урок</a>
+              </div>
+            </article>
+
+            <article class="lesson-card reveal">
+              <span class="label blue">Grade 3</span>
+              <h3>3 Grade Lesson</h3>
+              <p>
+                Ещё один готовый урок для 3 класса, который можно использовать отдельно
+                или как часть серии занятий.
+              </p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКУ НА СВОЙ УРОК В CANVA -->
+                <a class="pill-link" href="https://englishwithfarida.my.canva.site/3grade" target="_blank" rel="noreferrer">Открыть урок</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="worksheets">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">Worksheets &amp; Materials</span>
+              <h2>Keep PDFs, worksheets, and useful links in one place</h2>
+            </div>
+            <p>
+              Здесь можно размещать PDF, файлы с Google Drive, Canva-документы, домашние
+              задания и любые дополнительные материалы. Просто дублируй карточку, когда
+              захочешь добавить новое.
+            </p>
+          </div>
+
+          <div class="materials-grid">
+            <!-- ДОБАВИТЬ МАТЕРИАЛ: скопируй любой блок article.material-card -->
+            <article class="material-card reveal">
+              <span class="label green">PDF</span>
+              <h3>Grammar Worksheet</h3>
+              <p>Сюда можно поставить PDF с домашним заданием, повторением темы или практикой.</p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКУ НА PDF ИЛИ ФАЙЛ -->
+                <a class="pill-link" href="#" target="_blank" rel="noreferrer">Открыть PDF</a>
+              </div>
+            </article>
+
+            <article class="material-card reveal">
+              <span class="label blue">Ссылка</span>
+              <h3>Vocabulary Practice</h3>
+              <p>Можно добавить Quizlet, Canva-страницу, Google Drive документ или онлайн-лист.</p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКУ НА МАТЕРИАЛ -->
+                <a class="pill-link" href="#" target="_blank" rel="noreferrer">Открыть материал</a>
+              </div>
+            </article>
+
+            <article class="material-card reveal">
+              <span class="label pink">Папка</span>
+              <h3>Class Material Pack</h3>
+              <p>Подходит для конспектов, домашних заданий, правил урока и чек-листов.</p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКУ НА ПАПКУ ИЛИ ДОКУМЕНТ -->
+                <a class="pill-link" href="#" target="_blank" rel="noreferrer">Открыть папку</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="note-box reveal">
+            Подсказка: если захочешь добавлять свои файлы позже, просто замени `href="#"` на
+            ссылку из Google Drive, Dropbox, GitHub, Netlify или любого другого хранилища.
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="media">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">Photo &amp; Video</span>
+              <h2>Show your lessons through photos, videos, and visuals</h2>
+            </div>
+            <p>
+              Здесь ты можешь добавить фото с занятий, обложки уроков, короткие видео,
+              объяснения тем или ролики с YouTube. Всё специально оставлено простым для
+              ручного редактирования.
+            </p>
+          </div>
+
+          <div class="media-grid">
+            <article class="media-card reveal">
+              <span class="label pink">Фото урока</span>
+              <!-- ДЛЯ ФОТО: можно заменить весь блок div.media-preview ниже на тег
+                   <img class="media-image" src="images/lesson-photo.jpg" alt="Фото с урока" />
+                   или поставить ссылку на изображение из интернета -->
+              <div class="media-preview">
+                <div class="media-preview-content">
+                  <strong>Здесь может быть твое фото</strong>
+                  <p>Добавь фото урока, обложку Canva-презентации или кадр с занятия.</p>
+                </div>
+              </div>
+              <p>Такой блок отлично подходит для атмосферы уроков и личного бренда преподавателя.</p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКУ НА ГАЛЕРЕЮ ИЛИ ОТДЕЛЬНОЕ ИЗОБРАЖЕНИЕ -->
+                <a class="pill-link" href="#" target="_blank" rel="noreferrer">Открыть фото</a>
+              </div>
+            </article>
+
+            <article class="media-card reveal">
+              <span class="label blue">Видео</span>
+              <!-- ДЛЯ ВИДЕО: можно заменить div.video-placeholder на iframe из YouTube
+                   или на тег <video controls src="video/my-lesson.mp4"></video> -->
+              <div class="video-placeholder">
+                <div class="video-placeholder-content">
+                  <strong>Сюда можно вставить видео</strong>
+                  <p>Подойдет YouTube, Vimeo, Canva video или обычный MP4-файл.</p>
+                </div>
+              </div>
+              <p>Используй этот блок для объяснения темы, мини-урока или приветственного видео.</p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКУ НА ВИДЕО -->
+                <a class="pill-link" href="#" target="_blank" rel="noreferrer">Смотреть видео</a>
+              </div>
+            </article>
+
+            <article class="media-card reveal">
+              <span class="label gold">Визуальная подборка</span>
+              <div class="media-preview">
+                <div class="media-preview-content">
+                  <strong>Обложки, скриншоты, фрагменты уроков</strong>
+                  <p>Добавляй сюда свои лучшие материалы, короткие clips или превью новых уроков.</p>
+                </div>
+              </div>
+              <p>Можно использовать для обзора курсов, сторис-материалов или уроков по темам.</p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКУ НА CANVA, REEL, SHORTS ИЛИ ПАПКУ -->
+                <a class="pill-link" href="#" target="_blank" rel="noreferrer">Открыть медиа</a>
+                <a class="pill-link" href="#" target="_blank" rel="noreferrer">Смотреть reels</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="note-box reveal">
+            Ты сможешь менять эти блоки когда угодно: текст, фото, видео, кнопки и ссылки.
+            Самый простой способ — копировать карточку и вставлять свои данные на её место.
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="games">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">Games</span>
+              <h2>Add playful energy with mini games and external links</h2>
+            </div>
+            <p>
+              Внутри уже есть две простые мини-игры на JavaScript, а ещё ты можешь добавлять
+              ссылки на Wordwall, Baamboozle, Kahoot, Canva-игры и другие платформы.
+            </p>
+          </div>
+
+          <div class="games-grid">
+            <article class="game-card reveal">
+              <span class="label gold">Мини-квиз</span>
+              <h3>Choose the Correct Sentence</h3>
+              <p>Нажми на правильный вариант. Этот блок легко редактировать прямо в коде.</p>
+              <div id="quizOptions">
+                <button class="quiz-option" type="button" data-correct="false">She go to school every day.</button>
+                <button class="quiz-option" type="button" data-correct="true">She goes to school every day.</button>
+                <button class="quiz-option" type="button" data-correct="false">She going to school every day.</button>
+              </div>
+              <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
+            </article>
+
+            <article class="game-card reveal">
+              <span class="label blue">Слово</span>
+              <h3>Unscramble the Word</h3>
+              <p>Попробуй угадать английское слово. Нажми на кнопку, чтобы увидеть ответ.</p>
+              <div class="scramble-word" id="scrambleWord">GALNUAGE</div>
+              <button class="scramble-btn" id="revealWordBtn" type="button">Показать ответ</button>
+              <div class="scramble-feedback" id="scrambleFeedback" aria-live="polite"></div>
+            </article>
+
+            <article class="game-card reveal">
+              <span class="label pink">Внешние игры</span>
+              <h3>Add Your Favorite Game Links</h3>
+              <p>Подходит для Baamboozle, Wordwall, Canva activities, Kahoot или твоих страниц с играми.</p>
+              <div class="card-actions">
+                <!-- ВСТАВЬ СЮДА ССЫЛКИ НА ИГРЫ -->
+                <a class="pill-link" href="#" target="_blank" rel="noreferrer">Игра 1</a>
+                <a class="pill-link" href="#" target="_blank" rel="noreferrer">Игра 2</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="interactive-wrap">
+            <div class="card reveal">
+              <h3>How to Edit the Mini Games</h3>
+              <div class="check-list">
+                <div class="check-item">
+                  <div class="icon-dot">A</div>
+                  <div>
+                    <strong>Изменить варианты ответа</strong>
+                    <p>Поменяй текст кнопок в HTML и поставь `data-correct="true"` у правильного ответа.</p>
+                  </div>
+                </div>
+                <div class="check-item">
+                  <div class="icon-dot">B</div>
+                  <div>
+                    <strong>Обновить игру со словом</strong>
+                    <p>Измени набор букв в HTML и сам ответ в блоке JavaScript внизу файла.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card reveal">
+              <h3>Ideas for Future Updates</h3>
+              <div class="resource-list">
+                <div class="resource-item">
+                  <div class="icon-dot">+</div>
+                  <div>
+                    <strong>Сделать matching game</strong>
+                    <p>Добавь новую карточку с парами слов, эмодзи или переводами.</p>
+                  </div>
+                </div>
+                <div class="resource-item">
+                  <div class="icon-dot">+</div>
+                  <div>
+                    <strong>Подключить Canva-игры</strong>
+                    <p>Используй кнопки со ссылками, чтобы ученики сразу открывали готовые активности.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">Contact</span>
+              <h2>Make it easy for future students to reach you</h2>
+            </div>
+            <p>
+              Этот блок работает даже на статическом сайте. Сейчас форма переводит
+              человека в WhatsApp с готовым сообщением, а позже можно подключить
+              Formspree или другой сервис.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="form-card reveal">
+              <h3>Send Me a Message</h3>
+              <!-- РЕДАКТИРОВАТЬ: можно заменить data-whatsapp на другую ссылку WhatsApp -->
+              <!-- ПО ЖЕЛАНИЮ: позже можно подключить Formspree или email -->
+              <form id="contactForm" data-whatsapp="https://wa.me/message/IGZAGOXRAC2VC1">
+                <div class="field-grid">
+                  <label for="name">
+                    Имя
+                    <input id="name" name="name" type="text" placeholder="Ваше имя" required />
+                  </label>
+
+                  <label for="message">
+                    Сообщение
+                    <textarea
+                      id="message"
+                      name="message"
+                      placeholder="Напишите сообщение..."
+                      required
+                    ></textarea>
+                  </label>
+                </div>
+
+                <div class="button-row">
+                  <button class="primary-btn" type="submit">Send Message</button>
+                </div>
+              </form>
+
+              <p class="helper-text">
+                Сейчас эта форма переводит человека в WhatsApp с готовым сообщением.
+                Позже при желании можно подключить email-форму или Formspree.
+              </p>
+            </div>
+
+            <div class="card reveal">
+              <h3>Find Me Online</h3>
+              <p class="lead">
+                Ниже можно добавить Instagram, Telegram, WhatsApp, TikTok, email или другие
+                удобные для учеников способы связи.
+              </p>
+
+              <div class="social-grid">
+                <a class="contact-card" href="https://www.instagram.com/shynykulova_?igsh=MXAxOTNwNmE1amZncQ%3D%3D&amp;utm_source=qr" target="_blank" rel="noreferrer">
+                  <span class="label pink">Instagram</span>
+                  <h3>@shynykulova_</h3>
+                  <p>Публикуй обновления уроков, сторис и полезные мини-советы.</p>
+                </a>
+
+                <a class="contact-card" href="https://youtube.com/@englishwithfaridaa?si=DDy8kZkx1rI6ESm9" target="_blank" rel="noreferrer">
+                  <span class="label gold">YouTube</span>
+                  <h3>@englishwithfaridaa</h3>
+                  <p>Видео-уроки, объяснения тем, разборы и полезный английский контент.</p>
+                </a>
+
+                <a class="contact-card" href="https://www.tiktok.com/@shnqlva?_r=1&amp;_t=ZS-955q9iDzhiP" target="_blank" rel="noreferrer">
+                  <span class="label pink">TikTok</span>
+                  <h3>@shnqlva</h3>
+                  <p>Короткие полезные видео, английский в лёгком формате и идеи для уроков.</p>
+                </a>
+
+                <a class="contact-card" href="https://t.me/shynykulovafarida" target="_blank" rel="noreferrer">
+                  <span class="label blue">Telegram</span>
+                  <h3>@shynykulovafarida</h3>
+                  <p>Удобно для вопросов учеников, расписания и напоминаний об уроках.</p>
+                </a>
+
+                <a class="contact-card" href="https://wa.me/message/IGZAGOXRAC2VC1" target="_blank" rel="noreferrer">
+                  <span class="label green">WhatsApp</span>
+                  <h3>Quick Chat</h3>
+                  <p>Подходит для связи, записи на урок и коротких сообщений.</p>
+                </a>
+              </div>
+
+              <div class="note-box">
+                <!-- РЕДАКТИРОВАТЬ: замени все ссылки выше на свои реальные профили -->
+                Если захочешь, позже сюда можно добавить почту, сайт для записи или ещё больше соцсетей.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-box reveal">
+          <div>
+            <strong>English with Farida</strong>
+            <p class="footer-copy">Современный и удобный сайт, который можно редактировать самой и загружать на GitHub Pages или Netlify.</p>
+          </div>
+          <a class="secondary-btn" href="#home">Back to Top</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const body = document.body;
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileMenu = document.getElementById("mobileMenu");
+    const mobileLinks = mobileMenu.querySelectorAll("a");
+
+    function closeMobileMenu() {
+      mobileMenu.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      body.classList.remove("menu-open");
+    }
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = mobileMenu.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      body.classList.toggle("menu-open", isOpen);
+    });
+
+    mobileLinks.forEach((link) => {
+      link.addEventListener("click", closeMobileMenu);
+    });
+
+    const revealItems = document.querySelectorAll(".reveal");
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.16 }
+    );
+
+    revealItems.forEach((item) => revealObserver.observe(item));
+
+    const quizOptions = document.querySelectorAll(".quiz-option");
+    const quizFeedback = document.getElementById("quizFeedback");
+
+    quizOptions.forEach((option) => {
+      option.addEventListener("click", () => {
+        quizOptions.forEach((button) => {
+          button.disabled = true;
+          const isCorrect = button.dataset.correct === "true";
+          button.classList.toggle("correct", isCorrect);
+        });
+
+        const selectedIsCorrect = option.dataset.correct === "true";
+        if (!selectedIsCorrect) {
+          option.classList.add("wrong");
+        }
+
+        quizFeedback.textContent = selectedIsCorrect
+          ? "Верно! Отличная работа."
+          : "Почти. Правильный ответ уже подсвечен.";
+      });
+    });
+
+    // РЕДАКТИРОВАТЬ ИГРУ: если меняешь буквы в HTML, измени и ответ ниже
+    const revealWordBtn = document.getElementById("revealWordBtn");
+    const scrambleFeedback = document.getElementById("scrambleFeedback");
+    const scrambleAnswer = "LANGUAGE";
+
+    revealWordBtn.addEventListener("click", () => {
+      scrambleFeedback.textContent = `Ответ: ${scrambleAnswer}`;
+    });
+
+    const contactForm = document.getElementById("contactForm");
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const whatsappLink = contactForm.dataset.whatsapp || "https://wa.me/message/IGZAGOXRAC2VC1";
+      const name = document.getElementById("name").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const composedMessage = encodeURIComponent(
+        `Здравствуйте! Меня зовут ${name || "гость"}.\n\n${message}`
+      );
+      const separator = whatsappLink.includes("?") ? "&" : "?";
+
+      window.open(`${whatsappLink}${separator}text=${composedMessage}`, "_blank");
+    });
+  </script>
+</body>
+</html>
